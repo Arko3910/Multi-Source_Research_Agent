@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+*.egg-info/
+.DS_Store
+*.faiss
+*.pkl
+*.log
+.gradio/
+flagged/
