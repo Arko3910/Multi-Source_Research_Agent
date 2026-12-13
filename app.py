@@ -224,7 +224,6 @@ with gr.Blocks(title="Research Agent", css=CSS) as demo:
 
             with gr.Column(visible=False) as qa_section:
                 gr.HTML('<div class="section-tag" style="margin-top:1.5rem">04 — Ask Follow-Up Questions</div>')
-                # Gradio 6.0: bubble_full_width removed from Chatbot
                 chatbot = gr.Chatbot(
                     label="",
                     height=300,
@@ -249,5 +248,5 @@ with gr.Blocks(title="Research Agent", css=CSS) as demo:
     clear_btn.click(fn=clear_session, inputs=[], outputs=[report_output, sources_output, chatbot, qa_section, topic_input])
 
 if __name__ == "__main__":
-    # Gradio 6.0: css and theme passed here
+    # css is set on Blocks above
     demo.launch(share=False)
