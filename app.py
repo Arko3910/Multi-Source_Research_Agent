@@ -174,8 +174,8 @@ footer { display: none !important; }
 """
 
 # ── UI Layout ────────────────────────────────────────────────────────────────
-# Gradio 6.0: css and theme moved to launch(), not Blocks()
-with gr.Blocks(title="Research Agent") as demo:
+# Gradio 5: css is passed to Blocks()
+with gr.Blocks(title="Research Agent", css=CSS) as demo:
 
     gr.HTML("""
     <div class="header-wrap">
@@ -250,4 +250,4 @@ with gr.Blocks(title="Research Agent") as demo:
 
 if __name__ == "__main__":
     # Gradio 6.0: css and theme passed here
-    demo.launch(share=False, css=CSS)
+    demo.launch(share=False)
